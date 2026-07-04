@@ -1,0 +1,12 @@
+{
+  "name": "Sakthi Shield",
+  "description": "Your AI Guardian, Awake Always. A premium women's personal safety platform featuring real-time risk prediction, biometric security, live protection networks, and interactive emergency response HUD.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

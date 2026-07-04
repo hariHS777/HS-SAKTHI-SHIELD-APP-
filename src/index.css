@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@500;600&family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Satoshi", "Inter", sans-serif;
+  --font-logo: "Cinzel", serif;
+  --font-mono: "Geist", "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-cosmic-black: #09090F;
+  --color-cosmic-purple: #151028;
+  --color-cosmic-violet: #8B5CF6;
+  --color-cosmic-electric: #A855F7;
+  --color-cosmic-cyan: #00E5FF;
+  --color-cosmic-gold: #F5C542;
+  --color-cosmic-white: #F8FAFC;
+  --color-cosmic-gray: #A1A1AA;
+}
+
+/* Global premium typography and background styling */
+body {
+  font-family: var(--font-sans);
+  letter-spacing: 0.03em;
+  line-height: 1.625;
+  background-color: #09090F;
+}
+
+h1, h2, h3, h4, h5, h6, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.06em;
+  line-height: 1.35;
+}
+
+.font-logo {
+  font-family: var(--font-logo) !important;
+  letter-spacing: 0.08em;
+}
+
+/* Glassmorphism Panel styles matching the Sakthi Shield Cosmic Guardian Dark UI */
+.luxury-glass {
+  background: rgba(21, 16, 40, 0.45) !important;
+  backdrop-filter: blur(20px) !important;
+  border: 1px solid rgba(139, 92, 246, 0.18) !important;
+  box-shadow: 0 15px 50px 0 rgba(139, 92, 246, 0.12) !important;
+}
+
+.luxury-glass-gold {
+  background: rgba(34, 26, 5, 0.4) !important;
+  backdrop-filter: blur(20px) !important;
+  border: 1px solid rgba(245, 197, 66, 0.25) !important;
+  box-shadow: 0 15px 50px 0 rgba(245, 197, 66, 0.1) !important;
+}
+
+/* Premium Glassy SOS Button Effect (Sakthi Shield Cosmic Guardian) */
+.glass-sos-button {
+  background: radial-gradient(circle at 50% 0%, rgba(0, 229, 255, 0.35) 0%, rgba(139, 92, 246, 0.25) 50%, rgba(9, 9, 15, 0.95) 100%) !important;
+  backdrop-filter: blur(24px) !important;
+  border: 2.5px solid rgba(139, 92, 246, 0.5) !important;
+  box-shadow: 
+    0 0 35px rgba(139, 92, 246, 0.45), 
+    0 0 15px rgba(0, 229, 255, 0.3),
+    inset 0 0 25px rgba(139, 92, 246, 0.4),
+    inset 0 3px 10px rgba(255, 255, 255, 0.5),
+    0 16px 36px rgba(4, 2, 8, 0.9) !important;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.glass-sos-button:hover {
+  border-color: rgba(0, 229, 255, 0.75) !important;
+  box-shadow: 
+    0 0 50px rgba(139, 92, 246, 0.7), 
+    0 0 30px rgba(0, 229, 255, 0.65),
+    inset 0 0 35px rgba(139, 92, 246, 0.6),
+    inset 0 4px 14px rgba(255, 255, 255, 0.75),
+    0 20px 48px rgba(4, 2, 8, 0.95) !important;
+}
+
+/* Curved dome light-reflection on the top-half of the button */
+.glass-sos-button::before {
+  content: '';
+  position: absolute;
+  top: 0.5px;
+  left: 2px;
+  right: 2px;
+  height: 48%;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.45) 0%, rgba(255, 255, 255, 0.0) 100%);
+  border-radius: 50% 50% 48% 48% / 44px 44px 28px 28px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Cosmic Guardian Immersive Background Gradient */
+.bg-cosmic-gradient {
+  background: linear-gradient(
+    180deg,
+    #09090F 0%,
+    #151028 35%,
+    #22053D 70%,
+    #09090F 100%
+  ) !important;
+}
+
+/* Sophisticated Glassmorphism Card matching Screen 04/06 of Sakthi Shield */
+.glass-card {
+  background: rgba(255, 255, 255, 0.06) !important;
+  backdrop-filter: blur(20px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  box-shadow: 0 15px 50px rgba(139, 92, 246, 0.15) !important;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Cosmic Guardian Galaxy and Star Animations */
+@keyframes galaxy-slow-spin {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.15);
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+  }
+}
+
+@keyframes aurora-wave {
+  0%, 100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.95);
+  }
+}
+
+@keyframes star-twinkle {
+  0%, 100% {
+    opacity: 0.2;
+    transform: translateY(0) scale(0.8);
+  }
+  50% {
+    opacity: 0.95;
+    transform: translateY(-15px) scale(1.2);
+  }
+}
+
+.animate-galaxy {
+  animation: galaxy-slow-spin 45s infinite linear;
+}
+
+.animate-aurora-1 {
+  animation: aurora-wave 25s infinite ease-in-out;
+}
+
+.animate-aurora-2 {
+  animation: aurora-wave 35s infinite ease-in-out alternate;
+}
+
+.animate-star-slow {
+  animation: star-twinkle 12s infinite ease-in-out;
+}
+
+.animate-star-medium {
+  animation: star-twinkle 8s infinite ease-in-out;
+}
+
+.animate-star-fast {
+  animation: star-twinkle 5s infinite ease-in-out;
+}
+
